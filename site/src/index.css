@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Maven's own font files, hotlinked from maven.com (served with CORS *) */
+@font-face { font-family: "Sentient"; src: url("https://maven.com/_next/static/immutable/media/Sentient_Bold-s.p.0v6ree6dw2is8.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "BureauSerif"; src: url("https://maven.com/_next/static/immutable/media/light-s.p.3mbw8d1vbyb1s.woff2") format("woff2"); font-weight: 200; font-display: swap; }
+@font-face { font-family: "BureauSerif"; src: url("https://maven.com/_next/static/immutable/media/book-s.p.3jrfzh95ybjbw.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "BureauSans"; src: url("https://maven.com/_next/static/immutable/media/book-s.p.1own-0nhaddsj.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "BureauSans"; src: url("https://maven.com/_next/static/immutable/media/medium-s.p.10taa6bu2mqvx.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "BureauSans"; src: url("https://maven.com/_next/static/immutable/media/semibold-s.p.12-07xhp00aot.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+/* tokens from maven.com computed styles */
+@theme {
+  --color-navy: #080c28;
+  --color-navy2: #101531;
+  --color-slate: #333a5a;
+  --color-stripe: #182a71;
+  --color-cobalt: #3760be;
+  --color-lime: #cdff92;
+  --color-paper: #fafafa;
+  --color-mist: #eceff5;
+  --color-ink: #171717;
+  --color-gray: #737373;
+  --color-coral: #ff7a6b;
+  --font-sans: "BureauSans", system-ui, sans-serif;
+  --font-serif: "BureauSerif", Georgia, serif;
+  --font-display: "Sentient", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html { background: var(--color-paper); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); font-weight: 300; color: var(--color-ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+@layer base { h1, h2, h3 { text-wrap: balance; } }
+p { text-wrap: pretty; }
+.tnum { font-variant-numeric: tabular-nums; }
+::selection { background: var(--color-lime); color: var(--color-navy); }
+:focus-visible { outline: 3px solid var(--color-cobalt); outline-offset: 3px; border-radius: 6px; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+.stripes { background: repeating-linear-gradient(180deg, var(--color-cobalt) 0 2px, transparent 2px 7px); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
